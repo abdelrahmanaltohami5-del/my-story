@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsiv Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hidesider()> <a href="#"><img src="close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="hide"></a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Forun</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+        
+
+        <ul>
+            <li><a href="#">AURELLE</a></li>
+            <li class="hideOnMobile"><a href="#">Blog</a></li>
+            <li class="hideOnMobile"><a href="#">Products</a></li>
+            <li class="hideOnMobile"><a href="#">About</a></li>
+            <li class="hideOnMobile"><a href="#">Forun</a></li>
+            <li class="hideOnMobile"><a href="#">Login</a></li>
+            <li class="menu-button" onclick=showsider()> <a href="#"><img src="menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="menu"></a></li>
+        </ul>
+        </nav>
+        <section class="hero"></section>
+
+        <section id="Products"><h2>Products</h2></section>
+        <div class="Products-box"> 
+            <div class="Product-card"> <img src="images/bag1.jpg" alt=""> 
+                <h3>Elegant Bag</h3>
+                <p>1200</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag2.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag3.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag4.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+             <div class="Product-card"> <img src="images/bag5.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag6.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag7.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag8.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag9.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+            <div class="Product-card"> <img src="images/bag10.jpg" alt=""> 
+                <h3>Classic Bag</h3>
+                <p>1500</p>
+                <button> Add to Cart</button>
+            
+            </div>
+
+        </div>
+
+        
+        
+        <script>
+
+            function showsider(){
+                const sidebar = document.querySelector('.sidebar')
+                sidebar.style.display = 'flex'
+            }
+            function hidesider(){
+                const sidebar =document.querySelector('.sidebar')
+                sidebar.style.display = 'none'
+            } 
+
+            
+
+        </script>
+    
+    
+</body>
+</html>
